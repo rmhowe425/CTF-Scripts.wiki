@@ -7,6 +7,7 @@
     <td>Click Submit</td>
   </tr>
   <tr>
+    <td>System</td>
     <td></td>
     <td>Add recipe button is on the homepage</td>
     <td>Text fields to enter recipe information</td>
