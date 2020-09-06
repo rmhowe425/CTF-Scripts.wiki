@@ -3,7 +3,7 @@
     <td">User</td>
     <td>User decides on a new recipe</td>
     <td>Click add recipe button on homepage</td>
-    <td>Enter a negative number for the price, all other information is valid.</td>
+    <td>Enter a recipe name with the name of an existing recipe.</td>
     <td>Click Submit</td>
   </tr>
   <tr>
@@ -11,8 +11,8 @@
     <td></td>
     <td>Add recipe button is on the homepage</td>
     <td>Text fields to enter recipe information</td>
-    <td>Submit button saves recipe but will not save the recipe because the recipe contains an invalid amount. An error message is displayed in the 
-        bottom left of the screen alerting the user of the issue. All fields are cleared and the user is returned to the form to enter their recipe. 
+    <td>Submit button saves recipe but will not save the recipe because the recipe contains a duplicate name. An error message is displayed in the 
+        bottom left of the screen alerting the user of the issue. All fields are cleared and the user is returned to the form to enter their recipe 
     </td>
   </tr>
   <tr>
