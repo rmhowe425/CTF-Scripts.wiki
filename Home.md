@@ -1,9 +1,9 @@
 <table>
-  <tr>
+  <tr colspan = "4">
     <td">One</td>
     <td>Two</td>
   </tr>
-  <tr>
-    <td colspan="4">Three</td>
+  <tr colspan = "4">
+    <td>Three</td>
   </tr>
 </table>
