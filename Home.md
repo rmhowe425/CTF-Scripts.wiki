@@ -1,7 +1,7 @@
 <table>
   <tr>
-    <td colspan="4">One</td>
-    <td colspan="4">Two</td>
+    <td">One</td>
+    <td>Two</td>
   </tr>
   <tr>
     <td colspan="4">Three</td>
